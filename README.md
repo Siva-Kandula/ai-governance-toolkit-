@@ -2,7 +2,7 @@
 
 ![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.10+-blue.svg)
-![Build](https://github.com/sivakandula/ai-governance-toolkit/workflows/tests/badge.svg)
+![Build](https://github.com/Siva-Kandula/ai-governance-toolkit/workflows/tests/badge.svg)
 
 An open-source, production-grade Python toolkit for LLM governance. This suite enables automated bias evaluation, hallucination detection, robust Model Card generation, and compliance classification mapping directly to the **EU AI Act** and **NIST AI RMF**.
 
