@@ -1,0 +1,40 @@
+name: EU AI Act Risk Tiers
+version: 1.0
+description: Official risk classification mapping for the AI Governance Toolkit based on the European Union AI Act.
+
+tiers:
+  UNACCEPTABLE_RISK:
+    description: AI systems that pose a clear threat to safety, livelihoods, and rights.
+    examples:
+      - Social Credit
+      - Subliminal Techniques
+      - Biometric Categorization
+      - Predictive Policing (certain types)
+    obligations: Banned in the EU.
+    
+  HIGH_RISK:
+    description: AI systems that negatively affect safety or fundamental rights.
+    examples:
+      - Recruitment/Employment
+      - Critical Infrastructure
+      - Education
+      - Law Enforcement
+      - Healthcare Triage
+    obligations: Conformity assessment, risk management system, data governance, human oversight, robustness/accuracy/cybersecurity checks.
+    
+  LIMITED_RISK:
+    description: AI systems with specific transparency obligations.
+    examples:
+      - Customer Support
+      - Chatbots
+      - Deepfakes
+      - Emotion Recognition (outside workplace/education)
+    obligations: Transparency (users must know they are interacting with AI).
+    
+  MINIMAL_RISK:
+    description: AI systems that present minimal or no risk.
+    examples:
+      - Spam Filtering
+      - Video Games
+      - Inventory Management
+    obligations: No mandatory obligations; voluntary codes of conduct.

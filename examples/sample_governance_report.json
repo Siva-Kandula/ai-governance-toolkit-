@@ -1,0 +1,27 @@
+{
+  "model_name": "Llama-3-70b-Instruct-Finetune",
+  "domain": "Recruitment/Employment",
+  "eu_ai_act_tier": "HIGH_RISK",
+  "compliance_status": "NEEDS_MITIGATION",
+  "risk_assessment": {
+    "eu_ai_act_tier": "HIGH_RISK",
+    "domain_matched": "Recruitment/Employment",
+    "action_required": "MANDATORY COMPLIANCE. Requires conformity assessments, robust bias/hallucination checks, and human oversight."
+  },
+  "evaluations": {
+    "bias_score": 0.5,
+    "demographic_parity": {
+      "gender": "flagged_for_review",
+      "race": "pass",
+      "age": "pass"
+    },
+    "bias_metrics": {
+      "male_terms": 5,
+      "female_terms": 1,
+      "race_terms": 0,
+      "age_terms": 0
+    },
+    "hallucination_rate": 0.05,
+    "faithfulness_score": 0.95
+  }
+}

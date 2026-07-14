@@ -1,0 +1,30 @@
+name: NIST AI RMF Mapping
+version: 1.0
+description: Mapping of the AI Governance Toolkit components to the NIST AI Risk Management Framework (RMF).
+
+functions:
+  GOVERN:
+    description: Cultivate and implement a culture of risk management.
+    toolkit_mapping:
+      - component: toolkit/risk_classifier.py
+        details: Enforces overarching EU AI Act rules to govern which systems are permissible or require strict oversight.
+
+  MAP:
+    description: Recognize, understand, and document AI system context and capabilities.
+    toolkit_mapping:
+      - component: toolkit/model_card_generator.py
+        details: Documents the intended use, domain, and limitations of the AI system to establish context.
+
+  MEASURE:
+    description: Employ quantitative, qualitative, or mixed-method tools to analyze AI risks.
+    toolkit_mapping:
+      - component: toolkit/bias_evaluator.py
+        details: Measures demographic bias and statistical parity.
+      - component: toolkit/hallucination_detector.py
+        details: Measures the faithfulness and factual consistency of model outputs against ground truth.
+
+  MANAGE:
+    description: Prioritize risk and act upon the results of the Map and Measure functions.
+    toolkit_mapping:
+      - component: toolkit/report.py
+        details: Synthesizes metrics into a Governance Report Card, outputting actionable compliance status (e.g., NEEDS_MITIGATION).
